@@ -1,4 +1,4 @@
-# ExileDirection
+# fingerprinting
 https://t.me/PROJECT_RealHard
 ExileDirection Tweak Snapdragon 
 
